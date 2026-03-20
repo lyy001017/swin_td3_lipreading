@@ -1,0 +1,18 @@
+{
+  "backbone_type": "resnet",
+  "relu_type": "swish",
+  "width_mult": 1.0,
+
+  "tcn_num_layers": 3,
+  "tcn_kernel_size": [3],
+  "tcn_dropout": 0.1,
+  "tcn_dwpw": false,
+  "tcn_width_mult": 1,
+
+  "tcn_backend_type": "apat",
+  "tcn_d_model": 512,
+  "tcn_n_head": 4,
+  "tcn_dim_feedforward": 1024,
+
+  "use_boundary": false
+}

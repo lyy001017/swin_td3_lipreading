@@ -1,0 +1,15 @@
+{
+  "backbone_type": "swin",
+  "width_mult": 1.0,
+  "relu_type": "prelu",
+  "use_boundary": false,
+  "hidden_dim": 256,
+
+  "td3_B": 4,
+  "td3_N": 10,
+  "td3_L": 5,
+  "td3_k": 48,
+  "td3_t": 0.5,
+  "td3_c": 0.5,
+  "td3_dropout": 0.1
+}

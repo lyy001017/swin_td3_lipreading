@@ -1,0 +1,21 @@
+{
+
+  "backbone_type": "swin",
+  "relu_type": "prelu",
+  "width_mult": 1.0,
+
+  "use_boundary": false,
+
+  "td3_base_channels": 192,
+
+
+  "td3_blocks": 4,
+  "td3_N": 5,
+  "td3_L": 10,
+  "td3_growth": 48,
+
+
+  "td3_kernel_size": 3,
+  "td3_dropout": 0.2
+
+}

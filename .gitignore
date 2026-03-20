@@ -1,0 +1,54 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python cache / environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Logs and local runtime files
+*.log
+
+# Dataset directories
+data/
+LRW_skeleton/
+landmarks/
+datasets/outputs/
+
+# Keep dataset folder structure, ignore actual dataset contents
+datasets/audio_data/**
+!datasets/audio_data/
+!datasets/audio_data/README.md
+
+datasets/visual_data/**
+!datasets/visual_data/
+!datasets/visual_data/README.md
+
+# Training outputs
+train_logs/**
+!train_logs/
+!train_logs/README.md
+
+# Checkpoints and large binary artifacts
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.tar
+*.zip
+*.npz
+*.onnx
+*.bin
+*.safetensors
+
+# Large local resources that should not be pushed
+generate_landmarks/*.dat
+data/babbleNoise_resample_16K.npy

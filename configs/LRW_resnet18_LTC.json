@@ -1,0 +1,14 @@
+{
+  "backbone_type": "resnet",
+  "relu_type": "swish",
+  "width_mult": 1.0,
+
+
+  "tcn_backend_type": "ltc",
+  "tcn_num_layers": 1,
+  "ncp_units": 32,
+  "tcn_dropout": 0.1,
+  "hidden_dim": 256,
+  "ltc_input_dim": 64,
+  "use_boundary": false
+}
